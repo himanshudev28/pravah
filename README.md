@@ -11,6 +11,10 @@
 
 [What's New](#whats-new-in-11) · [Architecture](#architecture) · [Toolchain](#toolchain) · [Build](#build) · [Design Notes](#design-notes)
 
+<br>
+
+<img src="docs/banner.jpg" width="840" alt="Pravah — Offline Battery & Charging Meter">
+
 </div>
 
 ---
